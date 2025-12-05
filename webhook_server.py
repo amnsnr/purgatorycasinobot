@@ -73,7 +73,7 @@ class WebhookServer:
             order_number = data.get('order_number', '')
             source_amount = data.get('source_amount')
             
-            if status not in ['completed', 'mismatch']:
+            if status. lower() not in ['completed', 'mismatch', 'success', 'confirmed']:
                 logger.info(f"Webhook status: {status} - waiting for completed")
                 return web.json_response({"status": "pending", "message": f"Status: {status}"})
             
