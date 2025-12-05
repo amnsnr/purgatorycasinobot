@@ -1,0 +1,4 @@
+aiohttp>=3.9.0
+python-telegram-bot>=21.0
+APScheduler>=3.10.0
+plisio>=1.0.0
