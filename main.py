@@ -1803,7 +1803,7 @@ Your balance will be credited automatically after confirmations."""
 
     async def send_ltc_withdrawal(self, ltc_address: str, usd_amount: float) -> dict:
         """Send LTC withdrawal via Plisio API."""
-        api_key = os.getenv('PLISIO_SECRET_KEY')
+        api_key = os.getenv('wMlExjlEV0Gu2AXHuheIclaWDkDQj14wWNqpLz1p8dIt60uDyhA-ZmTKWVCntlj0')
         if not api_key:
             logger.error("PLISIO_SECRET_KEY not configured")
             return {"success": False, "error": "Plisio secret key not configured"}
